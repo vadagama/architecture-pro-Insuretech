@@ -1,0 +1,349 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.2.9 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.2.9">
+  <diagram name="to-be" id="insuretech-to-be">
+    <mxGraphModel dx="1357" dy="915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;strokeColor=none;fillColor=none;fontSize=22;fontStyle=1;" value="InsureTech — Технологическая архитектура (to-be)" vertex="1">
+          <mxGeometry height="40" width="1600" x="500" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="br_shape" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="140" width="190" x="170" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="br_icon" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=group;" value="" vertex="1">
+          <mxGeometry height="38" width="40" x="243" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="br_lbl" parent="1" style="verticalAlign=bottom;align=center;fillColor=none;strokeColor=none;html=1;fontSize=13;" value="Браузер&#xa;пользователя" vertex="1">
+          <mxGeometry height="75" width="190" x="170" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="b2b_shape" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="140" width="190" x="2220" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="b2b_icon" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=group;" value="" vertex="1">
+          <mxGeometry height="38" width="40" x="2293" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="b2b_lbl" parent="1" style="verticalAlign=bottom;align=center;fillColor=none;strokeColor=none;html=1;fontSize=13;" value="B2B Партнёры&#xa;(API клиенты)" vertex="1">
+          <mxGeometry height="75" width="190" x="2220" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="gslb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontStyle=1;" value="GSLB + DNS&#xa;(Global Server Load Balancer)&#xa;Health check каждые 10 сек." vertex="1">
+          <mxGeometry height="100" width="390" x="900" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="az1" parent="1" style="verticalAlign=bottom;align=center;overflow=width;fillColor=#f5f5f5;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=#666666;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=15;fontStyle=1;fontColor=#333333;" value="Зона доступности 1 (Primary)" vertex="1">
+          <mxGeometry height="900" width="1060" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s1" parent="1" style="verticalAlign=bottom;align=center;fillColor=#dae8fc;shape=stencil(vVNdD4IgFP01POIQms1nq//BEpVF4q6U9u/DoFJxPdjm2/04cO65cBDL2oo3AlHSGtAX0cncVIgdEKWyrgRIYyPEjohlhQZRgr7VucsbPiCH6Krvww29O0eGE5Q8XJaSaPcqnByWw9k2wWNZRFMHhzc+SlwhQHhATDxBj3kvWwzacCN1PSFXHEqBLRcuFC8nrbYTognKfjol65GSNIn28SL5SjGf2efL2UBMwO1nWykl3M1mzxJ8ib/eZHkrG8j47RMbfA1WSKWcP8f9uSFtyZmZHZ8=);strokeColor=#6c8ebf;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=13;" value="Kubernetes Cluster 1 (независимый)" vertex="1">
+          <mxGeometry height="490" width="1020" x="40" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s1_icon" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=group;" value="" vertex="1">
+          <mxGeometry height="38" width="40" x="988" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="ingress1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="K8s Ingress / LoadBalancer&#xa;Health Check (HTTP /health)" vertex="1">
+          <mxGeometry height="75" width="310" x="55" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="ns1" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=bottom;fontSize=12;" value="InsureTech namespace" vertex="1">
+          <mxGeometry height="345" width="990" x="55" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_wa" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="185" x="70" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_wa_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="web-app&#xa;(3 реплики)" vertex="1">
+          <mxGeometry height="100" width="185" x="70" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ca" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="185" x="275" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ca_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="core-app&#xa;(3 реплики)" vertex="1">
+          <mxGeometry height="100" width="185" x="275" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ci" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="185" x="480" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ci_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="client-info&#xa;(2 реплики)" vertex="1">
+          <mxGeometry height="100" width="185" x="480" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ipa" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="340" x="685" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ipa_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="ins-product-aggregator&#xa;(3 реплики)" vertex="1">
+          <mxGeometry height="100" width="340" x="685" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ics" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="300" x="70" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_ics_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="ins-comp-settlement&#xa;(2 реплики)" vertex="1">
+          <mxGeometry height="100" width="300" x="70" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="pg1_vm" parent="1" style="fillColor=#d5e8d4;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#82b366;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="180" width="560" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="pg1_icon" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIiBmaWxsPSJub25lIj4mI3hhOzxwYXRoIGQ9Ik0wIDE2QzAgNy4xNjM0NCA3LjE2MzQ0IDAgMTYgMFYwQzI0LjgzNjYgMCAzMiA3LjE2MzQ0IDMyIDE2VjE2QzMyIDI0LjgzNjYgMjQuODM2NiAzMiAxNiAzMlYzMkM3LjE2MzQ0IDMyIDAgMjQuODM2NiAwIDE2VjE2WiIgZmlsbD0iIzUyODJGRiIvPiYjeGE7PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMyA4SDE4QzIxLjMgOCAyNCAxMC43IDI0IDE0VjI0SDIwVjIwSDIyVjE5SDE4LjZDMTUuNSAxOSAxMyAxNi41IDEzIDEzLjRWOFpNMTkgMTdIMjFWMTVIMTlWMTdaTTEyIDkuMDk5OThWMTMuNEMxMiAxNi44IDE0LjYgMTkuNyAxOCAyMC4xVjIwLjZDMTggMjIgMTUuOCAyMy4xIDEzIDIzLjFDMTAuMiAyMy4xIDggMjIgOCAyMC42VjExLjZDOCAxMC4zIDkuNyA5LjI5OTk4IDEyIDkuMDk5OThaIiBmaWxsPSJ3aGl0ZSIvPiYjeGE7PC9zdmc+;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="55" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="pg1_lbl" parent="1" style="verticalAlign=middle;align=center;fillColor=#d5e8d4;strokeColor=#82b366;html=1;fontSize=13;fontStyle=1;" value="PostgreSQL Master&#xa;Patroni (HAProxy + etcd)&#xa;VM — отдельная ВМ" vertex="1">
+          <mxGeometry height="120" width="470" x="110" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="az2" parent="1" style="verticalAlign=bottom;align=center;overflow=width;fillColor=#f5f5f5;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=#666666;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=15;fontStyle=1;fontColor=#333333;" value="Зона доступности 2 (Secondary)" vertex="1">
+          <mxGeometry height="900" width="1060" x="1100" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s2" parent="1" style="verticalAlign=bottom;align=center;fillColor=#dae8fc;shape=stencil(vVNdD4IgFP01POIQms1nq//BEpVF4q6U9u/DoFJxPdjm2/04cO65cBDL2oo3AlHSGtAX0cncVIgdEKWyrgRIYyPEjohlhQZRgr7VucsbPiCH6Krvww29O0eGE5Q8XJaSaPcqnByWw9k2wWNZRFMHhzc+SlwhQHhATDxBj3kvWwzacCN1PSFXHEqBLRcuFC8nrbYTognKfjol65GSNIn28SL5SjGf2efL2UBMwO1nWykl3M1mzxJ8ib/eZHkrG8j47RMbfA1WSKWcP8f9uSFtyZmZHZ8=);strokeColor=#6c8ebf;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=13;" value="Kubernetes Cluster 2 (независимый)" vertex="1">
+          <mxGeometry height="490" width="1020" x="1120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s2_icon" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=group;" value="" vertex="1">
+          <mxGeometry height="38" width="40" x="2068" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="ingress2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="K8s Ingress / LoadBalancer&#xa;Health Check (HTTP /health)" vertex="1">
+          <mxGeometry height="75" width="310" x="1135" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="ns2" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=bottom;fontSize=12;" value="InsureTech namespace" vertex="1">
+          <mxGeometry height="345" width="990" x="1135" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_wa" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="185" x="1150" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_wa_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="web-app&#xa;(3 реплики)" vertex="1">
+          <mxGeometry height="100" width="185" x="1150" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ca" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="185" x="1355" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ca_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="core-app&#xa;(3 реплики)" vertex="1">
+          <mxGeometry height="100" width="185" x="1355" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ci" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="185" x="1560" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ci_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="client-info&#xa;(2 реплики)" vertex="1">
+          <mxGeometry height="100" width="185" x="1560" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ipa" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="340" x="1765" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ipa_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="ins-product-aggregator&#xa;(3 реплики)" vertex="1">
+          <mxGeometry height="100" width="340" x="1765" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ics" parent="1" style="fillColor=none;gradientColor=none;shape=stencil(vVPLEoIgFP0aljgEVuPa6j+YRGUica6U9vdhUKk4LWzG3X0cOPdcOIilTclrgShpDOiLaGVmSsQOiFJZlQKksRFiR8TSXIMoQN+qzOU175F9dNX3/obOnSP9CUoeLktIFL8KJ4flcLZN8NhtRJiDwxsf7VwhQHjAhniCDvNONhi04UbqakSuOBQCWy6cK16MWk0rRB2U/XRKVgMlSRwl+1nyhWI+s0+Xs4KYgNvPtlBKuJvVniX4En+9yfxWVpDx2yc2+Bosl0o5fw77U0PakjMzOz4B);strokeColor=#ff5958;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="100" width="300" x="1150" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_ics_l" parent="1" style="verticalAlign=middle;align=center;fillColor=#f8cecc;strokeColor=#b85450;html=1;fontSize=13;fontStyle=1;" value="ins-comp-settlement&#xa;(2 реплики)" vertex="1">
+          <mxGeometry height="100" width="300" x="1150" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="pg2_vm" parent="1" style="fillColor=#d5e8d4;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#82b366;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="180" width="560" x="1120" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="pg2_icon" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIiBmaWxsPSJub25lIj4mI3hhOzxwYXRoIGQ9Ik0wIDE2QzAgNy4xNjM0NCA3LjE2MzQ0IDAgMTYgMFYwQzI0LjgzNjYgMCAzMiA3LjE2MzQ0IDMyIDE2VjE2QzMyIDI0LjgzNjYgMjQuODM2NiAzMiAxNiAzMlYzMkM3LjE2MzQ0IDMyIDAgMjQuODM2NiAwIDE2VjE2WiIgZmlsbD0iIzUyODJGRiIvPiYjeGE7PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMyA4SDE4QzIxLjMgOCAyNCAxMC43IDI0IDE0VjI0SDIwVjIwSDIyVjE5SDE4LjZDMTUuNSAxOSAxMyAxNi41IDEzIDEzLjRWOFpNMTkgMTdIMjFWMTVIMTlWMTdaTTEyIDkuMDk5OThWMTMuNEMxMiAxNi44IDE0LjYgMTkuNyAxOCAyMC4xVjIwLjZDMTggMjIgMTUuOCAyMy4xIDEzIDIzLjFDMTAuMiAyMy4xIDggMjIgOCAyMC42VjExLjZDOCAxMC4zIDkuNyA5LjI5OTk4IDEyIDkuMDk5OThaIiBmaWxsPSJ3aGl0ZSIvPiYjeGE7PC9zdmc+;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="1135" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="pg2_lbl" parent="1" style="verticalAlign=middle;align=center;fillColor=#d5e8d4;strokeColor=#82b366;html=1;fontSize=13;fontStyle=1;" value="PostgreSQL Replica (Hot Standby)&#xa;Patroni (HAProxy + etcd)&#xa;VM — отдельная ВМ" vertex="1">
+          <mxGeometry height="120" width="470" x="1190" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="repl" edge="1" parent="1" source="pg1_vm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;fontStyle=1;strokeColor=#d6b656;strokeWidth=3;endArrow=open;startArrow=open;endFill=0;startFill=0;" target="pg2_vm" value="Streaming Replication (синхронная)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bkp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" value="Object Storage (S3)&#xa;pgBackRest Backup&#xa;Snapshot каждые 15 мин + WAL" vertex="1">
+          <mxGeometry height="100" width="320" x="530" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="bkp_a1" edge="1" parent="1" source="pg1_vm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;dashed=1;strokeColor=#b85450;endArrow=open;endFill=0;" target="bkp" value="backup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bkp_a2" edge="1" parent="1" source="pg2_vm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;dashed=1;strokeColor=#b85450;endArrow=open;endFill=0;" target="bkp" value="backup">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1400" y="1200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mon" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="Мониторинг&#xa;Prometheus + Grafana&#xa;+ Alertmanager (on-call)" vertex="1">
+          <mxGeometry height="100" width="320" x="80" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="mon_a1" edge="1" parent="1" source="mon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;dashed=1;strokeColor=#6c8ebf;endArrow=open;endFill=0;" target="k8s1" value="scrape">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mon_a2" edge="1" parent="1" source="mon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;dashed=1;strokeColor=#6c8ebf;endArrow=open;endFill=0;" target="k8s2" value="scrape">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="1300" />
+              <mxPoint x="1630" y="1300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ins1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" value="Страховая компания 1" vertex="1">
+          <mxGeometry height="70" width="240" x="2220" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ins2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" value="Страховая компания 2" vertex="1">
+          <mxGeometry height="70" width="240" x="2220" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ins3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" value="Страховая компания 3" vertex="1">
+          <mxGeometry height="70" width="240" x="2220" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="ins4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" value="Страховая компания 4" vertex="1">
+          <mxGeometry height="70" width="240" x="2220" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="ins5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" value="Страховая компания 5" vertex="1">
+          <mxGeometry height="70" width="240" x="2220" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="e_br_cdn" edge="1" parent="1" source="br_shape" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="cdn" value="HTTPS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="30" />
+              <mxPoint x="665" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_br_gslb" edge="1" parent="1" source="br_shape" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="gslb" value="HTTPS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1095" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_b2b_gslb" edge="1" parent="1" source="b2b_shape" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="gslb" value="HTTPS / REST">
+          <mxGeometry relative="1" x="-0.2632" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="1790" y="125" />
+              <mxPoint x="1790" y="105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gslb_i1" edge="1" parent="1" source="gslb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ingress1" value="HTTP">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1095" y="180" />
+              <mxPoint x="210" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gslb_i2" edge="1" parent="1" source="gslb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ingress2" value="HTTP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i1_wa" edge="1" parent="1" source="ingress1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;" target="s1_wa" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i1_ca" edge="1" parent="1" source="ingress1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;" target="s1_ca" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i2_wa" edge="1" parent="1" source="ingress2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;" target="s2_wa" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i2_ca" edge="1" parent="1" source="ingress2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;" target="s2_ca" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ca1_pg1" edge="1" parent="1" source="s1_ca" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="pg1_vm" value="TCP/SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="625" />
+              <mxPoint x="320" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ci1_pg1" edge="1" parent="1" source="s1_ci" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="pg1_vm" value="TCP/SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="572" y="670" />
+              <mxPoint x="320" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ics1_pg1" edge="1" parent="1" source="s1_ics" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="pg1_vm" value="TCP/SQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ca2_pg2" edge="1" parent="1" source="s2_ca" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="pg2_vm" value="TCP/SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="625" />
+              <mxPoint x="1400" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ci2_pg2" edge="1" parent="1" source="s2_ci" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="pg2_vm" value="TCP/SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1652" y="660" />
+              <mxPoint x="1400" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ics2_pg2" edge="1" parent="1" source="s2_ics" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="pg2_vm" value="TCP/SQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ipa1_i1" edge="1" parent="1" source="s1_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins1" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="855" y="360" />
+              <mxPoint x="2340" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa1_i2" edge="1" parent="1" source="s1_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins2" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="440" />
+              <mxPoint x="1600" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa1_i3" edge="1" parent="1" source="s1_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins3" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="440" />
+              <mxPoint x="1090" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa1_i4" edge="1" parent="1" source="s1_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins4" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="855" y="770" />
+              <mxPoint x="2190" y="770" />
+              <mxPoint x="2190" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa1_i5" edge="1" parent="1" source="s1_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins5" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="855" y="230" />
+              <mxPoint x="2560" y="230" />
+              <mxPoint x="2560" y="675" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa2_i1" edge="1" parent="1" source="s2_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins1" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1935" y="315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa2_i3" edge="1" parent="1" source="s2_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins3" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2190" y="440" />
+              <mxPoint x="2190" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ipa2_i5" edge="1" parent="1" source="s2_ipa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;endArrow=open;endFill=0;" target="ins5" value="REST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2530" y="450" />
+              <mxPoint x="2530" y="675" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cdn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1;" value="CDN&#xa;(статический контент)" vertex="1">
+          <mxGeometry height="80" width="270" x="530" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="db_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=11;fillColor=#ffe6cc;strokeColor=#d79b00;align=left;" value="БД: PostgreSQL + Patroni&#xa;• Streaming replication (синхронная)&#xa;• pgBackRest: snapshot каждые 15 мин → S3&#xa;• WAL-архив непрерывно&#xa;• RPO = 15 мин | RTO = 45 мин&#xa;• Шардирование НЕ нужно (50 GB)" vertex="1">
+          <mxGeometry height="165" width="430" x="620" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=11;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;" value="K8s: Независимые кластеры в каждом AZ (НЕ растянутый кластер).&#xa;Причина: нет зависимости от межЦОД-сети, изоляция отказов,&#xa;упрощённая эксплуатация. GSLB управляет маршрутизацией." vertex="1">
+          <mxGeometry height="80" width="430" x="615" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="failover_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=11;fillColor=#ffe6cc;strokeColor=#d79b00;align=left;" value="Стратегия: Active-Active (георезервирование)&#xa;• Оба AZ обрабатывают трафик одновременно&#xa;• При сбое AZ — GSLB переключает на второй&#xa;• Автоматическое переключение, RTO &lt; 15 мин" vertex="1">
+          <mxGeometry height="120" width="390" x="1360" y="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
